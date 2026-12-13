@@ -21,7 +21,7 @@ Research Atelier 是一款本地优先的科研工作台，面向不同学科的
 
 ## 在 Windows 上运行
 
-准备 Python、Node.js 和 pnpm。环境要求和完整命令见 [开发文档](DEVELOPMENT.md)。
+准备 Python 3.11 或更新版本、Node.js 24（最低 22）和 pnpm 11.25.0。安装 Node.js 后，可用 `npm.cmd install --global pnpm@11.25.0` 安装项目指定的 pnpm 版本。环境要求和完整命令见 [开发文档](DEVELOPMENT.md)。
 
 在项目目录打开 PowerShell，首次安装依赖：
 

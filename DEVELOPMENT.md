@@ -3,7 +3,7 @@
 ## 1. Prerequisites
 
 - Windows 10 or later.
-- Node.js 20+ and pnpm 9+.
+- Node.js 22 or newer, with Node.js 24 recommended, and pnpm 11.25.0 as pinned in `package.json`. From Node.js 24, run `npm.cmd install --global pnpm@11.25.0` to install the pinned version.
 - Python 3.11+.
 - Existing Python or Conda environments remain user-owned. The app does not mutate them automatically.
 

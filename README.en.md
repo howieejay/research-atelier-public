@@ -63,6 +63,8 @@ Research Atelier is a local-first research workspace for organizing projects, ta
 
 ## Local Development
 
+Use Python 3.11 or newer, Node.js 24 (minimum 22), and pnpm 11.25.0. From PowerShell, install the pinned pnpm version with `npm.cmd install --global pnpm@11.25.0`.
+
 ```powershell
 # One-time install
 python -m venv .venv
