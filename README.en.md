@@ -2,6 +2,8 @@
 
 [简体中文](README.md)
 
+[Share your feedback](https://v.wjx.cn/vm/t1nQkEd.aspx) about your experience, issues, or feature suggestions.
+
 Research Atelier is a local-first research workspace for organizing projects, tasks, literature, research data, Python workflows, AI collaboration, notes, and writing across disciplines.
 
 ## Current Status
