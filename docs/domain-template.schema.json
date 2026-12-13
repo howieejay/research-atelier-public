@@ -1,0 +1,57 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://research-atelier.local/schemas/domain-template.schema.json",
+  "title": "Research Atelier Domain Template",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "version", "nameKey", "descriptionKey", "source"],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+    },
+    "version": {
+      "type": "string",
+      "pattern": "^\\d+\\.\\d+\\.\\d+$"
+    },
+    "nameKey": { "type": "string", "minLength": 1 },
+    "descriptionKey": { "type": "string", "minLength": 1 },
+    "source": {
+      "enum": ["built-in", "local", "community"]
+    },
+    "disciplines": {
+      "type": "array",
+      "items": { "type": "string" },
+      "uniqueItems": true
+    },
+    "projectDefaults": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "titleKey": { "type": "string" },
+        "categoryKey": { "type": "string" },
+        "descriptionKey": { "type": "string" }
+      }
+    },
+    "taskTemplates": {
+      "type": "array",
+      "maxItems": 20,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["titleKey"],
+        "properties": {
+          "titleKey": { "type": "string" },
+          "descriptionKey": { "type": "string" },
+          "priority": { "enum": ["low", "medium", "high"] },
+          "dueInDays": { "type": "integer", "minimum": 0, "maximum": 365 }
+        }
+      }
+    },
+    "modulePresets": {
+      "type": "array",
+      "items": { "type": "string" },
+      "uniqueItems": true
+    }
+  }
+}

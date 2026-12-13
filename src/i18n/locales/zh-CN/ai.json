@@ -1,0 +1,12 @@
+{
+  "plannedLab": {
+    "title": "AI 实验室",
+    "status": "模型配置暂未开放",
+    "action": "查看模型设置"
+  },
+  "plannedAssistant": {
+    "title": "AI 助手",
+    "status": "AI 对话暂未开放",
+    "action": "查看模型设置"
+  }
+}

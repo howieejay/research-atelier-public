@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="科研工作台 / Research Atelier — an open-source, domain-agnostic research workspace."
+    />
+    <meta name="theme-color" content="#edf0ee" />
+    <script>
+      (() => {
+        try {
+          const direct = localStorage.getItem("research-atelier-theme");
+          let mode =
+            direct === "light" || direct === "dark" || direct === "system"
+              ? direct
+              : null;
+          if (!mode) {
+            const legacy = localStorage.getItem("research-atelier-ui");
+            if (legacy) {
+              const parsed = JSON.parse(legacy);
+              const candidate = parsed && parsed.state && parsed.state.theme;
+              if (
+                candidate === "light" ||
+                candidate === "dark" ||
+                candidate === "system"
+              ) {
+                mode = candidate;
+              }
+            }
+          }
+          mode = mode || "light";
+          const dark =
+            mode === "dark" ||
+            (mode === "system" &&
+              window.matchMedia("(prefers-color-scheme: dark)").matches);
+          document.documentElement.dataset.theme = dark ? "dark" : "light";
+          document.documentElement.dataset.themeMode = mode;
+          document.documentElement.style.colorScheme = dark ? "dark" : "light";
+          const meta = document.querySelector('meta[name="theme-color"]');
+          if (meta) meta.setAttribute("content", dark ? "#101411" : "#EDF0EE");
+        } catch {
+          document.documentElement.dataset.theme = "light";
+          document.documentElement.style.colorScheme = "light";
+        }
+      })();
+    </script>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=4" />
+    <title>科研工作台 · Research Atelier</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
+

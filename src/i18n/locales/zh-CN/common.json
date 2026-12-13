@@ -1,0 +1,346 @@
+{
+  "app": {
+    "name": "科研工作台",
+    "englishName": "Research Atelier",
+    "tagline": "项目 · 文献 · 数据 · 代码",
+    "productLine": "开源科研工作台"
+  },
+  "nav": {
+    "groups": {
+      "workspace": "工作空间",
+      "planner": "科研计划",
+      "researchResources": "科研资源",
+      "researchTools": "科研工具",
+      "knowledge": "知识管理",
+      "assistant": "智能辅助",
+      "personal": "个人中心"
+    },
+    "dashboard": "首页",
+    "projects": "项目管理",
+    "tasks": "任务看板",
+    "calendar": "科研日历",
+    "plannerOverview": "工作概览",
+    "plannerDaily": "每日工作",
+    "plannerWeekly": "每周工作",
+    "workLog": "工作日志",
+    "reports": "日报与周报",
+    "plannerAnalytics": "工作统计",
+    "resourcesOverview": "资源概览",
+    "literature": "文献管理",
+    "venues": "学术会议与期刊",
+    "attachments": "科研附件",
+    "dataLibrary": "资料库",
+    "analysisLab": "数据分析",
+    "pythonLab": "代码实验室",
+    "aiLab": "AI 实验室",
+    "notes": "随手记",
+    "knowledgeBase": "知识库",
+    "writing": "论文写作",
+    "aiAssistant": "AI 助手",
+    "researchAnalytics": "统计看板",
+    "settings": "设置"
+  },
+  "resourcesOverview": {
+    "description": "查看会议、期刊和科研附件的收录情况。",
+    "openCatalog": "打开会议与期刊目录",
+    "openAttachments": "打开科研附件",
+    "fileCount": "附件数量",
+    "loadFailed": "暂时无法加载这项资源的统计。"
+  },
+  "topbar": {
+    "breadcrumbLabel": "页面路径",
+    "searchLabel": "搜索工作空间",
+    "searchShortcut": "Ctrl + K",
+    "openSearch": "打开全局搜索",
+    "quickAdd": "快捷新建",
+    "newProject": "新建项目",
+    "newTask": "新建任务",
+    "askAi": "询问 AI 助手",
+    "aiSettings": "AI 模型设置",
+    "notifications": "通知",
+    "notificationsEmpty": "暂无新通知",
+    "notificationsHint": "截止提醒会在可用后显示在这里。",
+    "settings": "设置",
+    "userMenu": "打开用户菜单",
+    "openNavigation": "打开导航",
+    "closeNavigation": "关闭导航",
+    "expandSidebar": "展开侧边栏",
+    "collapseSidebar": "收起侧边栏",
+    "online": "本地服务已连接",
+    "offline": "本地服务未连接",
+    "checkAgain": "重新检查",
+    "service": {
+      "starting": "后端正在启动",
+      "online": "服务正常",
+      "unavailable": "后端暂时不可用",
+      "databaseError": "数据库连接异常",
+      "storageError": "附件存储不可用"
+    }
+  },
+  "language": {
+    "switch": "切换语言",
+    "display": "中 / EN",
+    "zhCN": "简体中文",
+    "enUS": "English",
+    "changed": "语言已切换"
+  },
+  "theme": {
+    "menuLabel": "主题",
+    "switchToLight": "切换到浅色模式",
+    "switchToDark": "切换到深色模式",
+    "light": "浅色模式",
+    "dark": "深色模式",
+    "system": "跟随系统",
+    "systemLight": "当前系统主题：浅色",
+    "systemDark": "当前系统主题：深色"
+  },
+  "actions": {
+    "create": "创建",
+    "cancel": "取消",
+    "save": "保存",
+    "saveChanges": "保存更改",
+    "edit": "编辑",
+    "delete": "删除",
+    "archive": "归档",
+    "open": "打开",
+    "viewAll": "查看全部",
+    "retry": "重试",
+    "close": "关闭",
+    "refresh": "刷新",
+    "browse": "选择文件夹",
+    "test": "测试",
+    "add": "添加",
+    "back": "返回",
+    "confirm": "确认",
+    "remove": "移除",
+    "restore": "恢复",
+    "next": "下一页",
+    "previous": "上一页",
+    "today": "今天",
+    "backToToday": "回到今天",
+    "configure": "前往配置",
+    "loadMore": "加载更多",
+    "clear": "清除"
+  },
+  "controls": {
+    "selectTime": "选择时间",
+    "startTime": "开始时间",
+    "endTime": "结束时间",
+    "timeHour": "小时",
+    "timeMinute": "分钟",
+    "searchOptions": "搜索选项",
+    "noResults": "没有匹配选项",
+    "selectDate": "选择日期",
+    "previousMonth": "上个月",
+    "nextMonth": "下个月",
+    "addTag": "添加标签...",
+    "removeTag": "移除标签 {{tag}}"
+  },
+  "status": {
+    "project": {
+      "planning": "计划中",
+      "active": "进行中",
+      "on_hold": "已暂停",
+      "completed": "已完成",
+      "archived": "已归档"
+    },
+    "task": {
+      "todo": "待开始",
+      "in_progress": "进行中",
+      "completed": "已完成",
+      "cancelled": "已取消"
+    },
+    "priority": {
+      "low": "低",
+      "medium": "中",
+      "high": "高",
+      "urgent": "紧急"
+    }
+  },
+  "states": {
+    "loading": "加载中...",
+    "saving": "正在保存...",
+    "saved": "已保存",
+    "error": "加载失败",
+    "empty": "暂无内容",
+    "offline": "后端服务未连接",
+    "notFound": "未找到页面",
+    "readOnly": "只读",
+    "notConfigured": "未配置",
+    "connected": "已连接",
+    "connectionFailed": "连接失败"
+  },
+  "sidebar": {
+    "systemReady": "本地系统就绪",
+    "backendOffline": "后端未连接",
+    "keepGoing": "保持专注",
+    "keepGoingHint": "让问题、证据和下一步保持清晰。",
+    "role": "科研工作者",
+    "account": "本地账户"
+  },
+  "search": {
+    "title": "搜索科研工作台",
+    "placeholder": "搜索项目、任务、文献、数据、笔记...",
+    "hint": "输入至少两个字符开始搜索",
+    "searching": "正在搜索本地记录...",
+    "unavailable": "搜索服务不可用，请检查后端连接。",
+    "noResults": "没有匹配记录",
+    "keyboardHint": "↑↓ 选择 · Enter 打开 · Esc 关闭",
+    "groups": {
+      "commands": "快捷操作",
+      "navigation": "前往",
+      "records": "本地记录"
+    },
+    "commands": {
+      "newProject": "新建项目",
+      "newProjectHint": "打开项目表单并开始一个新项目",
+      "newTask": "新建任务",
+      "newTaskHint": "打开任务表单并记录下一步工作",
+      "openProjects": "项目管理",
+      "openProjectsHint": "查看、筛选和整理科研项目",
+      "openTasks": "任务看板",
+      "openTasksHint": "查看看板、列表与日历任务",
+      "openCalendar": "科研日历",
+      "openCalendarHint": "按日期查看任务与科研节点",
+      "openPlanner": "科研计划",
+      "openPlannerHint": "管理每日任务、周目标、工作日志和报告",
+      "openAttachments": "科研附件",
+      "openAttachmentsHint": "搜索、下载和关联科研过程文件",
+      "openSettings": "设置",
+      "openSettingsHint": "管理外观、存储、Python、AI 与安全"
+    },
+    "types": {
+      "project": "项目",
+      "task": "任务",
+      "work_log": "工作日志",
+      "attachment": "附件",
+      "literature": "文献",
+      "dataset": "数据",
+      "experiment": "实验",
+      "note": "笔记"
+    }
+  },
+  "time": {
+    "updated": "更新于",
+    "created": "创建于",
+    "due": "截止",
+    "start": "开始",
+    "notSet": "未设置",
+    "noDueDate": "无截止日期",
+    "secondsAgo": "几秒前",
+    "justNow": "刚刚"
+  },
+  "common": {
+    "noProject": "未关联项目",
+    "uncategorized": "未分类",
+    "tasksCount": "{{count}} 个任务",
+    "tasksCount_one": "{{count}} 个任务",
+    "tasksCount_other": "{{count}} 个任务",
+    "projectCount": "{{count}} 个项目",
+    "projectCount_one": "{{count}} 个项目",
+    "projectCount_other": "{{count}} 个项目",
+    "readMore": "了解更多",
+    "comingLater": "后续阶段开放",
+    "planned": "规划中",
+    "confirmArchive": "确认归档"
+  },
+  "errors": {
+    "backendUnavailable": "本地后端服务不可用。",
+    "requestFailed": "请求失败，请稍后重试。",
+    "loadDashboard": "首页数据无法加载。",
+    "loadProjects": "项目数据无法加载。",
+    "loadTasks": "任务数据无法加载。",
+    "loadPlanner": "科研计划数据无法加载。",
+    "loadAttachments": "科研附件无法加载。",
+    "loadSettings": "设置数据无法加载。",
+    "saveFailed": "保存失败，请检查输入后重试。",
+    "network": "网络请求失败。"
+  },
+  "weekdays": {
+    "mon": "一",
+    "tue": "二",
+    "wed": "三",
+    "thu": "四",
+    "fri": "五",
+    "sat": "六",
+    "sun": "日"
+  },
+  "plannedExtra": {
+    "knowledge": {
+      "title": "知识库",
+      "status": "知识库暂未开放"
+    },
+    "writing": {
+      "title": "论文写作",
+      "status": "论文写作暂未开放"
+    }
+  },
+  "notFound": {
+    "title": "页面不存在",
+    "description": "当前 Research Atelier 版本中没有这个路由。",
+    "back": "返回首页"
+  },
+  "modal": {
+    "close": "关闭弹窗"
+  },
+  "progress": {
+    "label": "进度"
+  },
+  "recordTrash": {
+    "duplicate": "该路径已重新登记。",
+    "types": {
+      "storage": "存储位置",
+      "interpreters": "Python 环境",
+      "projects": "项目",
+      "tasks": "任务",
+      "weekly-goals": "周目标",
+      "work-logs": "工作日志",
+      "notes": "随手记",
+      "reports": "报告草稿",
+      "attachments": "附件",
+      "conferences": "会议",
+      "journals": "期刊",
+      "evaluations": "期刊评价",
+      "issues": "特刊"
+    },
+    "clear": "清空回收站",
+    "clearTitle": "清空回收站？",
+    "clearDescription": "将彻底删除「{{category}}」所有分页中的 {{count}} 条记录，无法恢复。有关联保护的记录和磁盘上的科研文件会保留。",
+    "clearSuccess": "已永久删除 {{count}} 条记录",
+    "clearProtected": "已彻底删除 {{deleted}} 条记录，保留 {{protected}} 条有关联保护的记录。",
+    "title": "回收站",
+    "description": "恢复后，记录会回到删除前的状态。",
+    "empty": "回收站为空",
+    "archivedEmpty": "没有已归档的记录",
+    "archiveTab": "已归档",
+    "moveTitle": "移入回收站？",
+    "moveDescription": "「{{title}}」将移入回收站，可以恢复。关联任务、报告和文件会保留。",
+    "purge": "彻底删除",
+    "purgeTitle": "永久删除这条记录？",
+    "purgeDescription": "「{{title}}」删除后无法恢复。关联的科研文件会保留。",
+    "reportLinked": "这条日志仍被报告引用，无法永久删除。",
+    "failed": "操作未完成，请重试。",
+    "success": {
+      "trash": "已移入回收站",
+      "restore": "记录已恢复",
+      "purge": "记录已永久删除"
+    },
+    "attachmentReportLinked": "此附件仍被报告引用，无法彻底删除。",
+    "journalHasRecords": "此期刊仍有特刊或评价，请先处理关联记录。",
+    "storageHasAttachments": "此存储位置仍有附件记录，无法彻底删除。",
+    "recordChanged": "这条记录的删除状态已变化，已刷新回收站。",
+    "filter": "按分类筛选回收站",
+    "category": {
+      "all": "全部记录",
+      "today-tasks": "今日任务"
+    },
+    "clearCategory": "清空此分类",
+    "restoreAll": "一键恢复",
+    "restoreAllTitle": "批量恢复记录？",
+    "restoreAllDescription": "恢复「{{category}}」所有分页中的 {{count}} 条记录。记录会回到删除前的状态。",
+    "restoreSuccess": "已恢复 {{count}} 条记录",
+    "restoreSkipped": "已恢复 {{count}} 条记录，跳过 {{skipped}} 条已重新登记的路径。",
+    "recordCount_one": "{{count}} 条记录",
+    "recordCount_other": "{{count}} 条记录"
+  }
+}

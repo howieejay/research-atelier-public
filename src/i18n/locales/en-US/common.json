@@ -1,0 +1,346 @@
+{
+  "app": {
+    "name": "Research Atelier",
+    "englishName": "Research Atelier",
+    "tagline": "Projects · Literature · Data · Code",
+    "productLine": "Open-source Research Workspace"
+  },
+  "nav": {
+    "groups": {
+      "workspace": "Workspace",
+      "planner": "Research Planner",
+      "researchResources": "Research Resources",
+      "researchTools": "Research Tools",
+      "knowledge": "Knowledge",
+      "assistant": "Assistant",
+      "personal": "Personal"
+    },
+    "dashboard": "Home",
+    "projects": "Projects",
+    "tasks": "Task Board",
+    "calendar": "Research Calendar",
+    "plannerOverview": "Work Overview",
+    "plannerDaily": "Daily Work",
+    "plannerWeekly": "Weekly Work",
+    "workLog": "Work Log",
+    "reports": "Reports",
+    "plannerAnalytics": "Work Analytics",
+    "resourcesOverview": "Resource Overview",
+    "literature": "Literature",
+    "venues": "Academic Venues",
+    "attachments": "Attachments",
+    "dataLibrary": "Data Library",
+    "analysisLab": "Analysis",
+    "pythonLab": "Code Lab",
+    "aiLab": "AI Lab",
+    "notes": "Quick Notes",
+    "knowledgeBase": "Knowledge Base",
+    "writing": "Writing",
+    "aiAssistant": "AI Assistant",
+    "researchAnalytics": "Analytics",
+    "settings": "Settings"
+  },
+  "resourcesOverview": {
+    "description": "View your conference, journal, and research attachment totals.",
+    "openCatalog": "Open the venue catalog",
+    "openAttachments": "Open research attachments",
+    "fileCount": "Files",
+    "loadFailed": "Could not load these resource totals."
+  },
+  "topbar": {
+    "breadcrumbLabel": "Breadcrumb",
+    "searchLabel": "Search workspace",
+    "searchShortcut": "Ctrl + K",
+    "openSearch": "Open global search",
+    "quickAdd": "Quick add",
+    "newProject": "New project",
+    "newTask": "New task",
+    "askAi": "Ask AI Assistant",
+    "aiSettings": "AI model settings",
+    "notifications": "Notifications",
+    "notificationsEmpty": "You are all caught up",
+    "notificationsHint": "Deadline reminders will appear here when available.",
+    "settings": "Settings",
+    "userMenu": "Open user menu",
+    "openNavigation": "Open navigation",
+    "closeNavigation": "Close navigation",
+    "expandSidebar": "Expand sidebar",
+    "collapseSidebar": "Collapse sidebar",
+    "online": "Local backend connected",
+    "offline": "Local backend offline",
+    "checkAgain": "Check again",
+    "service": {
+      "starting": "Backend starting",
+      "online": "Backend and storage healthy",
+      "unavailable": "Backend temporarily unavailable",
+      "databaseError": "Database connection error",
+      "storageError": "Attachment storage unavailable"
+    }
+  },
+  "language": {
+    "switch": "Switch language",
+    "display": "中 / EN",
+    "zhCN": "简体中文",
+    "enUS": "English",
+    "changed": "Language updated"
+  },
+  "theme": {
+    "menuLabel": "Theme",
+    "switchToLight": "Switch to Light Mode",
+    "switchToDark": "Switch to Dark Mode",
+    "light": "Light Mode",
+    "dark": "Dark Mode",
+    "system": "System",
+    "systemLight": "Current system theme: Light",
+    "systemDark": "Current system theme: Dark"
+  },
+  "actions": {
+    "create": "Create",
+    "cancel": "Cancel",
+    "save": "Save",
+    "saveChanges": "Save changes",
+    "edit": "Edit",
+    "delete": "Delete",
+    "archive": "Archive",
+    "open": "Open",
+    "viewAll": "View all",
+    "retry": "Try again",
+    "close": "Close",
+    "refresh": "Refresh",
+    "browse": "Browse",
+    "test": "Test",
+    "add": "Add",
+    "back": "Back",
+    "confirm": "Confirm",
+    "remove": "Remove",
+    "restore": "Restore",
+    "next": "Next",
+    "previous": "Previous",
+    "today": "Today",
+    "backToToday": "Back to today",
+    "configure": "Configure",
+    "loadMore": "Load more",
+    "clear": "Clear"
+  },
+  "controls": {
+    "selectTime": "Select time",
+    "startTime": "Start time",
+    "endTime": "End time",
+    "timeHour": "Hour",
+    "timeMinute": "Minute",
+    "searchOptions": "Search options",
+    "noResults": "No matching options",
+    "selectDate": "Select date",
+    "previousMonth": "Previous month",
+    "nextMonth": "Next month",
+    "addTag": "Add tag...",
+    "removeTag": "Remove tag {{tag}}"
+  },
+  "status": {
+    "project": {
+      "planning": "Planning",
+      "active": "Active",
+      "on_hold": "On Hold",
+      "completed": "Completed",
+      "archived": "Archived"
+    },
+    "task": {
+      "todo": "To Do",
+      "in_progress": "In Progress",
+      "completed": "Completed",
+      "cancelled": "Cancelled"
+    },
+    "priority": {
+      "low": "Low",
+      "medium": "Medium",
+      "high": "High",
+      "urgent": "Urgent"
+    }
+  },
+  "states": {
+    "loading": "Loading...",
+    "saving": "Saving...",
+    "saved": "Saved",
+    "error": "Failed to load",
+    "empty": "Nothing here yet",
+    "offline": "Backend offline",
+    "notFound": "Page not found",
+    "readOnly": "Read only",
+    "notConfigured": "Not configured",
+    "connected": "Connected",
+    "connectionFailed": "Connection failed"
+  },
+  "sidebar": {
+    "systemReady": "System ready",
+    "backendOffline": "Backend offline",
+    "keepGoing": "Stay focused",
+    "keepGoingHint": "Keep the question, evidence, and next step clear.",
+    "role": "Researcher",
+    "account": "Local account"
+  },
+  "search": {
+    "title": "Search your research workspace",
+    "placeholder": "Search projects, tasks, literature, data, notes...",
+    "hint": "Type at least two characters",
+    "searching": "Searching local records...",
+    "unavailable": "Search is unavailable. Check the backend connection.",
+    "noResults": "No matching records",
+    "keyboardHint": "↑↓ to select · Enter to open · Esc to close",
+    "groups": {
+      "commands": "Quick actions",
+      "navigation": "Go to",
+      "records": "Local records"
+    },
+    "commands": {
+      "newProject": "New project",
+      "newProjectHint": "Open the project form and start a new project",
+      "newTask": "New task",
+      "newTaskHint": "Open the task form and capture the next action",
+      "openProjects": "Projects",
+      "openProjectsHint": "Review, filter, and organize research projects",
+      "openTasks": "Task Board",
+      "openTasksHint": "View tasks as a board, list, or calendar",
+      "openCalendar": "Research Calendar",
+      "openCalendarHint": "View tasks and research milestones by date",
+      "openPlanner": "Research Planner",
+      "openPlannerHint": "Manage daily work, weekly goals, logs, and reports",
+      "openAttachments": "Research Attachments",
+      "openAttachmentsHint": "Search, download, and link research process files",
+      "openSettings": "Settings",
+      "openSettingsHint": "Manage appearance, storage, Python, AI, and security"
+    },
+    "types": {
+      "project": "Project",
+      "task": "Task",
+      "work_log": "Work Log",
+      "attachment": "Attachment",
+      "literature": "Literature",
+      "dataset": "Dataset",
+      "experiment": "Experiment",
+      "note": "Note"
+    }
+  },
+  "time": {
+    "updated": "Updated",
+    "created": "Created",
+    "due": "Due",
+    "start": "Start",
+    "notSet": "Not set",
+    "noDueDate": "No due date",
+    "secondsAgo": "seconds ago",
+    "justNow": "Just now"
+  },
+  "common": {
+    "noProject": "No project",
+    "uncategorized": "Uncategorized",
+    "tasksCount": "{{count}} tasks",
+    "tasksCount_one": "{{count}} task",
+    "tasksCount_other": "{{count}} tasks",
+    "projectCount": "{{count}} projects",
+    "projectCount_one": "{{count}} project",
+    "projectCount_other": "{{count}} projects",
+    "readMore": "Learn more",
+    "comingLater": "Available in a later phase",
+    "planned": "Planned",
+    "confirmArchive": "Confirm archive"
+  },
+  "errors": {
+    "backendUnavailable": "The local backend is unavailable.",
+    "requestFailed": "Request failed. Please try again.",
+    "loadDashboard": "Dashboard data could not be loaded.",
+    "loadProjects": "Projects could not be loaded.",
+    "loadTasks": "Tasks could not be loaded.",
+    "loadPlanner": "Research Planner data could not be loaded.",
+    "loadAttachments": "Research attachments could not be loaded.",
+    "loadSettings": "Settings could not be loaded.",
+    "saveFailed": "Save failed. Check the input and try again.",
+    "network": "Network request failed."
+  },
+  "weekdays": {
+    "mon": "Mon",
+    "tue": "Tue",
+    "wed": "Wed",
+    "thu": "Thu",
+    "fri": "Fri",
+    "sat": "Sat",
+    "sun": "Sun"
+  },
+  "plannedExtra": {
+    "knowledge": {
+      "title": "Knowledge Base",
+      "status": "Knowledge Base is unavailable"
+    },
+    "writing": {
+      "title": "Writing",
+      "status": "Manuscript editing is unavailable"
+    }
+  },
+  "notFound": {
+    "title": "Page not found",
+    "description": "This route does not exist in the current Research Atelier build.",
+    "back": "Back to Home"
+  },
+  "modal": {
+    "close": "Close dialog"
+  },
+  "progress": {
+    "label": "Progress"
+  },
+  "recordTrash": {
+    "duplicate": "This path is already registered.",
+    "types": {
+      "storage": "Storage locations",
+      "interpreters": "Python environments",
+      "projects": "Projects",
+      "tasks": "Tasks",
+      "weekly-goals": "Weekly goals",
+      "work-logs": "Work logs",
+      "notes": "Notes",
+      "reports": "Draft reports",
+      "attachments": "Attachments",
+      "conferences": "Conferences",
+      "journals": "Journals",
+      "evaluations": "Journal evaluations",
+      "issues": "Special issues"
+    },
+    "clear": "Empty Trash",
+    "clearTitle": "Empty Trash?",
+    "clearDescription": "Permanently delete {{count}} records across all pages of “{{category}}”. Protected records and research files on disk will be kept.",
+    "clearSuccess": "Permanently deleted {{count}} records",
+    "clearProtected": "Permanently deleted {{deleted}} records and kept {{protected}} protected records.",
+    "title": "Trash",
+    "description": "Restoring a record returns it to its previous state.",
+    "empty": "Trash is empty",
+    "archivedEmpty": "No archived records",
+    "archiveTab": "Archived",
+    "moveTitle": "Move to Trash?",
+    "moveDescription": "“{{title}}” moves to Trash and can be restored. Related tasks, reports, and files are kept.",
+    "purge": "Delete permanently",
+    "purgeTitle": "Permanently delete this record?",
+    "purgeDescription": "“{{title}}” cannot be recovered after deletion. Related research files are kept.",
+    "reportLinked": "A report still references this work log. Permanent deletion is unavailable.",
+    "failed": "The operation could not be completed. Try again.",
+    "success": {
+      "trash": "Moved to Trash",
+      "restore": "Record restored",
+      "purge": "Record permanently deleted"
+    },
+    "attachmentReportLinked": "A report still references this attachment. Permanent deletion is unavailable.",
+    "journalHasRecords": "This journal still has special issues or evaluations. Resolve those records first.",
+    "storageHasAttachments": "This storage location still holds attachments. Permanent deletion is unavailable.",
+    "recordChanged": "This record changed. Trash has been refreshed.",
+    "filter": "Filter Trash by category",
+    "category": {
+      "all": "All records",
+      "today-tasks": "Today’s tasks"
+    },
+    "clearCategory": "Empty category",
+    "restoreAll": "Restore all",
+    "restoreAllTitle": "Restore these records?",
+    "restoreAllDescription": "Restore {{count}} records across all pages of “{{category}}” to their previous state.",
+    "restoreSuccess": "Restored {{count}} records",
+    "restoreSkipped": "Restored {{count}} records and skipped {{skipped}} duplicate registrations.",
+    "recordCount_one": "{{count}} record",
+    "recordCount_other": "{{count}} records"
+  }
+}

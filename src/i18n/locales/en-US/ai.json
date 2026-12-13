@@ -1,0 +1,12 @@
+{
+  "plannedLab": {
+    "title": "AI Lab",
+    "status": "Model setup is unavailable",
+    "action": "View model settings"
+  },
+  "plannedAssistant": {
+    "title": "AI Assistant",
+    "status": "AI chat is unavailable",
+    "action": "View model settings"
+  }
+}

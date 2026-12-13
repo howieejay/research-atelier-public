@@ -1,0 +1,2 @@
+"""Research Atelier backend package."""
+
